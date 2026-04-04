@@ -1,0 +1,59 @@
+{
+    "name": "0db-repl",
+    "version": "0.0.1",
+    "description": "0db REPL playground for testing 0db database.",
+    "main": "bin/index.js",
+    "bin": {
+        "0db": "bin/index.js"
+    },
+    "scripts": {
+        "start": "node ./bin/index.js",
+        "dev": "npm link 0db && nodemon ./bin/index.js --ignore db.json",
+        "readme": "markdown-toc -i README.md"
+    },
+    "author": {
+        "name": "Ambratolm",
+        "email": "ambratolm@gmail.com"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "0db": "^0.0.1",
+        "colors": "^1.4.0",
+        "faker": "^5.5.3",
+        "local-repl": "^4.0.0"
+    },
+    "gitHead": "16253bc46c5abf5d3396d00d30a49953b7d644fb",
+    "_id": "0db-repl@0.0.1",
+    "_nodeVersion": "13.14.0",
+    "_npmVersion": "6.14.4",
+    "dist": {
+        "integrity": "sha512-Abxwu6eawT09qzJC+tkzE8YUwb0NgRNvAwvJYJ2ayxUu9uFEhqmy8DqMoRksga/G+bKRprBIbFqgvb4zEpArTA==",
+        "shasum": "97ae2820ef75dc165c15b62c1c51bf494ee85bc5",
+        "tarball": "https://registry.npmjs.org/0db-repl/-/0db-repl-0.0.1.tgz",
+        "fileCount": 6,
+        "unpackedSize": 573881,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJhudzyCRA9TVsSAnZWagAAFGsP/iwQ9eChaFVvDpAmKZlL\nyRpwpAD7UmWsyfRLtoYUzKKGPUkpGj7HGYslIOhMz+k/28hOFKLqxcSZFzwj\n3qmsWwG2q53T8UQ4YIdsikU6hwnKbbHFWcAyIEh4ux7gP5arqONuOdc47WS5\nSpYrrgWwGQ+62Bho0wwIcHGbBb10DqgF1SHWMzz9t7yof4fY9ZZBD9Wue0my\nlay8b3I5aFMFQ/iIKtlyCbz0zekpD6LOKR3mGT2O+1volHA1ogDDpbBCR9DB\niveWOA4Ou7K8cGnelwR73VNxwzVsh8wXlUWKqUjvC97fHxvDszvqscRjsipR\n794nf4KxDhaPbGNsx0nvvnwwY/wk0gO6P3LmrIM0z/bC4g8QPMZCBrUiwezd\nRhVjTs8D70wzzysdp+RsRjBBJOkBxkfvL2/7mNbN0LqeFOzHMcsuEn+pANOr\nFONpkjt9iqaQMTnH5pZ5W2KEY5bqEcI8qmYXTnZiVmeg56e3V1H1pcSh7kPL\nety3FKach+yeYpRwF89ukY8dufz0kibziWFkCwBWoFsFsur9iuQq2SSZiUUs\nkQnqfz9E1kN6HerjfXylr6DM9kb2SPjbKuZWLAMxS7XTIoS7gg6Du96Lwdts\njyiCXWomzbK0FwMDQFx+zvoCtGKFN2jSzPpmtZQs/hy6yNnLVcDM5idOQQG8\nHlte\r\n=9G12\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIF2bWC2bBbRKXAwup8du3/ZZNXOnT03l0jMDE0UUlPS/AiEAnTS93fCXDlqGuLyOkgDZKRd9Ai9MjyjFK65OnRmNdsA="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ambratolm",
+        "email": "ambratolm@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ambratolm",
+            "email": "ambratolm@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0db-repl_0.0.1_1633397324845_0.7405883060876284"
+    },
+    "_hasShrinkwrap": false
+}
