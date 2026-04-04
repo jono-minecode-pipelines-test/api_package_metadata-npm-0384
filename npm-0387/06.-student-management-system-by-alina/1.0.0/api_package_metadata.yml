@@ -1,0 +1,50 @@
+{
+    "name": "06.-student-management-system-by-alina",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "06.-student-management-system-by-alina": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": {
+        "name": "syeda alina"
+    },
+    "license": "MIT",
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7",
+        "@types/node": "^20.14.2"
+    },
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "_id": "06.-student-management-system-by-alina@1.0.0",
+    "_nodeVersion": "21.6.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-RoUwv5NptNJffCZ40L7Skxk6iZpoH+NjnFGVweaCSCRhcBp+JfpYt/xeKRdlBPMMJzoBSiffTMm+dEjmNlOiNA==",
+        "shasum": "09dfeb34f3d09c96426ea6bc93fe5a1250bc1272",
+        "tarball": "https://registry.npmjs.org/06.-student-management-system-by-alina/-/06.-student-management-system-by-alina-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 19609,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIBjXol6oC2GWkZuJgQTQXY65qgh4sIA1vuSaqG6EpNbLAiAKZ6FQ7wMrPPtEkhoyAy828BYgGzOZVJf/CjxGWwQK2A=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "syeda-aleena",
+        "email": "awhngsu2689@gmail.com"
+    },
+    "directories": {},
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06.-student-management-system-by-alina_1.0.0_1719479624253_0.293134348634581"
+    },
+    "_hasShrinkwrap": false
+}

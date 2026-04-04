@@ -1,0 +1,53 @@
+{
+    "name": "06_gy_utils_00",
+    "version": "1.1.2",
+    "description": "a javascript utils",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [
+        "math",
+        "format",
+        "count",
+        "Data",
+        "sum",
+        "mul"
+    ],
+    "author": {
+        "name": "gy"
+    },
+    "license": "MIT",
+    "_id": "06_gy_utils_00@1.1.2",
+    "_nodeVersion": "18.20.0",
+    "_npmVersion": "10.5.0",
+    "dist": {
+        "integrity": "sha512-opPsmSFC2E/p/4J4cDFsqKyY+1JNiXyrzQSMFXxSOwDIBRKN3FDYp1zCouvrUcUIOCPlMjViUN9GJ/YXu/s3zw==",
+        "shasum": "2f8003bea49bf20f6dc17bc9ee44f09f4b5cabea",
+        "tarball": "https://registry.npmjs.org/06_gy_utils_00/-/06_gy_utils_00-1.1.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 682,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQD+fSmQxhL+Z2oopojiIk+zM29VntWtvm7N4YKjXIcGhwIgdm7nK16n511+0EdE69fWLnptbnLhj+IBhXvglgcdNhc="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "gy12345654321",
+        "email": "1792569517@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "gy12345654321",
+            "email": "1792569517@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/06_gy_utils_00_1.1.2_1712219879851_0.2364184215228886"
+    },
+    "_hasShrinkwrap": false
+}

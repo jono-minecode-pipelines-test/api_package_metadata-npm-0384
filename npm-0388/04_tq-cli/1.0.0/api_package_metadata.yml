@@ -1,0 +1,49 @@
+{
+    "name": "04_tq-cli",
+    "version": "1.0.0",
+    "main": "index.js",
+    "bin": {
+        "tqcli": "lib/index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "commander": "^12.1.0"
+    },
+    "_id": "04_tq-cli@1.0.0",
+    "_nodeVersion": "20.10.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-cXTNtdtAVrTKd/v405PXMsjjLFengxCOoqd4P+c1EY8MlADCbdRWnHATrfMVDoBk0nmRJ1UYAwT826NwvDihmA==",
+        "shasum": "3303962894c1da1933a3858f455f653a3226b7cc",
+        "tarball": "https://registry.npmjs.org/04_tq-cli/-/04_tq-cli-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 1488,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGNtg2zf2OtjMM7A4j7t3M0nzgbN3PAW1igFwzr7DrCHAiBZ2N+Gl3ftuCzZKLYXQWrTPbUKcHYZyAzbCItRLQcLsQ=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "muzizi",
+        "email": "tqiao626@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "muzizi",
+            "email": "tqiao626@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04_tq-cli_1.0.0_1723783650632_0.8986042545900763"
+    },
+    "_hasShrinkwrap": false
+}

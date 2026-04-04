@@ -1,0 +1,56 @@
+{
+    "name": "04-random-color",
+    "version": "1.0.0",
+    "description": "Printing a string with random color",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js"
+    },
+    "keywords": [
+        "color",
+        "colors",
+        "print",
+        "console",
+        "console.log",
+        "random color"
+    ],
+    "author": {
+        "name": "Nivos"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "colors": "^1.4.0"
+    },
+    "_id": "04-random-color@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "6.13.6",
+    "dist": {
+        "integrity": "sha512-CY9Jh65osAfgj2IvSzoF43oJRyGo/uDf4NMphhRXNSbwEK+nJRELIMBM5fRptK7vI6uxEAM8WgBToDoQIf6iHg==",
+        "shasum": "378dd748591c55620369f02f4a4ab86e1d457260",
+        "tarball": "https://registry.npmjs.org/04-random-color/-/04-random-color-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 1168,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQDZ7n5Zs3S5LfjYDyAqnKVD1NCuHGEOaS58sb6oq/MYcgIhANSjyqDCkJp6ElWV/j8vdnq9kUticdu0u4A2Wgv0y/ff"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "nivos01",
+        "email": "niv.jbt@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "nivos01",
+            "email": "niv.jbt@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/04-random-color_1.0.0_1706465827932_0.2569949174267663"
+    },
+    "_hasShrinkwrap": false
+}
