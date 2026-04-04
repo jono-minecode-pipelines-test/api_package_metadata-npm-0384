@@ -1,0 +1,45 @@
+{
+    "name": "10_utils",
+    "version": "1.0.0",
+    "description": "This is JokerMax's util-package",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "JokerMax"
+    },
+    "license": "ISC",
+    "_id": "10_utils@1.0.0",
+    "_nodeVersion": "20.10.0",
+    "_npmVersion": "10.2.3",
+    "dist": {
+        "integrity": "sha512-KpfOfw3S+OCV53+uieRtihl5erHih2HP0HvdllBL3IAiP+Dh+VSjVJYzELMhP4SjJOOxuCrgf/pEGUhah/0img==",
+        "shasum": "bb0db34af7a51963b5c103ffe0a93504527639de",
+        "tarball": "https://registry.npmjs.org/10_utils/-/10_utils-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 4198,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIDHEBbwAoHLl9CJrcoWlqVdzNFVWitpgYRAJgBXC5A0iAiAEOZWHrb9vjOIOjYw6MK/JLwc11BoJkuzV8RhODHol0A=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "littlejoker",
+        "email": "yishinanzhong@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "littlejoker",
+            "email": "yishinanzhong@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10_utils_1.0.0_1715502751042_0.23170161940826617"
+    },
+    "_hasShrinkwrap": false
+}

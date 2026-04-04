@@ -1,0 +1,45 @@
+{
+    "name": "11rikao",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "11rikao@1.0.0",
+    "_nodeVersion": "16.18.0",
+    "_npmVersion": "8.19.2",
+    "dist": {
+        "integrity": "sha512-sg1jOEPprmlfgaVGpqWy9MWb2IoTUjZ+aJIgvfjPI2GBeNbO/es3N7OE9nW84/qIdcPZbdaqaD2CULqSWUwxgA==",
+        "shasum": "9dac8dcb3a3fcd5bec01df9722458db6427e7831",
+        "tarball": "https://registry.npmjs.org/11rikao/-/11rikao-1.0.0.tgz",
+        "fileCount": 3,
+        "unpackedSize": 952,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIDQkvkMpWqbmGjPn5+GbyL+7cdlyIiwCvgaCfJndDT3+AiEAi9E2SpcJUwXcptjoCvXK5eXlcTMAwA08hgar4C4B/Eo="
+            }
+        ],
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v4.10.10\r\nComment: https://openpgpjs.org\r\n\r\nwsFzBAEBCAAGBQJjbZ23ACEJED1NWxICdlZqFiEECWMYAoorWMhJKdjhPU1b\r\nEgJ2VmrObw//TD2b6YjekyUtcXR8ffpbvnMUiG2XKOdGALpYyL/D6x527jn4\r\nXzIxSEydw6gSPIj4Qd+2i/eevl9ARPKCBoXcre0QvSF76prPa8R8JaKgfg3j\r\nHQtPBwfbeZqhtyVyOSJ5LzRNJ/oSfl4DWLeF+ChMo3V0OHtNvaKGkXJ7mYdJ\r\neCev7REw4840qz3/t/lxkJdYj1AiENLaudRljidHdzp215tBRrMUhbBXrQ83\r\nw0QlNgLcfg6mH6J65Opotsxvury6WhX1FhckjkB4C59ub/iKDlMu+GcxQWJX\r\nmGR4uf80czG4xTqjVrDUvukQxiQ2r4OBo7k3yTZ7YHrXKosnbZN/FsCV0AOn\r\nouFndeCRnpvIYBkoF/o1Wsogu6qKw7dCEYGCce1jZH+Y79qBof7TLqvLzIP5\r\nV02dqJ3LZP9wEP3kfayfZcfCjKAQxb9hLCw5zWariEBN7s/sZ3OlLLL9eUVX\r\nvAXeHXUUFH/FecXJX61uhgD1BJ5egGP9sMKOq9AAYbf+eTskjSe1TR9aEB6S\r\nTLIHNrWLb+fW0CO/uvJpYkKQcWxp0F4tERrzgH8gKuKvvwgsBn7g9ms/qnuB\r\nL4e4GRoTIuJklvX+v3HXOthIOTQofMmvoMEZOu8fJ8up27Ib1Y1OMS1ngOLa\r\n/7ww1szl9XizJEHrtsG9XLJz8qfAY6ZCdm8=\r\n=owB0\r\n-----END PGP SIGNATURE-----\r\n"
+    },
+    "_npmUser": {
+        "name": "jinyiling",
+        "email": "3020569033@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "jinyiling",
+            "email": "3020569033@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/11rikao_1.0.0_1668128183485_0.24759510441626253"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,54 @@
+{
+    "name": "11-hasan-student-management-system-cli",
+    "version": "3.0.2",
+    "author": {
+        "name": "Maaz Hasan"
+    },
+    "license": "MIT",
+    "_id": "11-hasan-student-management-system-cli@3.0.2",
+    "maintainers": [
+        {
+            "name": "maazhasan",
+            "email": "hmaaz344@gmail.com"
+        }
+    ],
+    "bin": {
+        "11-hasan-student-management-system-cli": "main.js"
+    },
+    "dist": {
+        "shasum": "a408e550336b1bc8d142be3744f80cd58be4bc85",
+        "tarball": "https://registry.npmjs.org/11-hasan-student-management-system-cli/-/11-hasan-student-management-system-cli-3.0.2.tgz",
+        "fileCount": 4,
+        "integrity": "sha512-B7VrtgVhXADH3z9khvKQQf/gYd2XDEvjHWDSZEKHx9QCiRnA4PxUCdIsb3Jl7Rgcd5QahCt7NDYNBUhHThyyFQ==",
+        "signatures": [
+            {
+                "sig": "MEUCIQD4gT/PhDM/t8lkuXRgJuypxobe8OQ8iaMPQHonNRWItgIgAWSuf4f2XmM1aG8qeEXqXmdQMDdbS/uInLRJblVdqPU=",
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA"
+            }
+        ],
+        "unpackedSize": 21460
+    },
+    "main": "index.js",
+    "type": "module",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "_npmUser": {
+        "name": "maazhasan",
+        "email": "hmaaz344@gmail.com"
+    },
+    "_npmVersion": "10.8.0",
+    "directories": {},
+    "_nodeVersion": "20.13.1",
+    "dependencies": {
+        "inquirer": "^9.2.23"
+    },
+    "_hasShrinkwrap": false,
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_npmOperationalInternal": {
+        "tmp": "tmp/11-hasan-student-management-system-cli_3.0.2_1718393167904_0.27095553122410987",
+        "host": "s3://npm-registry-packages"
+    }
+}

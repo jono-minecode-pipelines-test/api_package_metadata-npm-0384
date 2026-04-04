@@ -1,0 +1,45 @@
+{
+    "name": "12-8",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "_id": "12-8@1.0.0",
+    "_nodeVersion": "14.5.0",
+    "_npmVersion": "6.14.8",
+    "dist": {
+        "integrity": "sha512-HMSgDSgt690ZwCvhDn5aqPH8/isXQdVZcJT6vmnoVV6FrQ4muPWjgyGnMgmYHMGWBNg5cXKqGNlHbG4LApqplg==",
+        "shasum": "6b8c0dcd9a1548e66a7f4f845012b009f17b5e19",
+        "tarball": "https://registry.npmjs.org/12-8/-/12-8-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 294,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJfzs2zCRA9TVsSAnZWagAAcMcP/0Nl+Hv2yveHtjEYOo8o\nlTiT66RlKk99296xh/kPmL33OIeyBLRlY93kZrLlKqS5RqNV1H5Syer66OFs\nH/daFqv9+NuunEHr2IuYggwLcJQic6MwT5hvzEYdTwqGOfi23E21mLtCmkKV\nROKg7DgAmTaMZ63UvF8m1ANUA0o043bdZI6VHGKMqskiiH/50zZvj0+OP9ub\nEVVjx8Tq6105sa6qsAMSYDXjjQRFY1tNlf06oD4YHqGXk9YGKzOU8t/r0wit\noItF5gIlcFdRYfP3ZHy0DrDKiJwMQ6ky9g9a6yF1KBqeHYd5HUDKPWrfPpT9\nHHLNjJE5pCcAORs0M3aC/pMZEij7Q2zf+rcPsqOiz0y/ouHlV++f1Bx1M8l2\nIRvSWu1QPV91EqeZpsH4v4PlnzYx7JD/+EczwnGKuNmoy6pJZc7l/s59e61H\nDZlSFE/YcgBW0+fMNOn7aHzYk4KD4NLspCGUMNtz4DJzJTw2LR+tmJ04VRES\n2xPKIQRuI/Lrs8Gw5jDgdIz8cAgzT8upw18Ffvh3lqOqbCslR44Jy/ib38Jf\nySGgBvivwQVVDJulJqPxHHUlbhBlV8EKZqiF0VJylWGpfTXOQziMfzbumt3g\nbbBXEgTmUJOA5gk2J3HIbKgJosiDjaSPHcUkLv9/ddt9ZkS6EabXvp5UKNAP\nwof1\r\n=JXk3\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIEx5pTUhCGz0VdorEGT8QQE+psUYWLkspVqmDLFmPb06AiABp0IaZKI5eLQGPgVyATYAm7jxevUuGZsJx71pRgnwIA=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "q1587997356",
+        "email": "1587997356@qq.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "q1587997356",
+            "email": "1587997356@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12-8_1.0.0_1607388595233_0.49136749097600085"
+    },
+    "_hasShrinkwrap": false
+}

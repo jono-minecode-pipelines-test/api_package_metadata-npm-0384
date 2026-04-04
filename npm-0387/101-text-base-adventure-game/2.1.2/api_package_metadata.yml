@@ -1,0 +1,53 @@
+{
+    "name": "101-text-base-adventure-game",
+    "version": "2.1.2",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "101-text-base-adventure-game": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "chalk": "^5.3.0",
+        "inquirer": "^9.2.20"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "101-text-base-adventure-game@2.1.2",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-1D7Fqrkc3PazRl/5YlPPcFyGeUp3zB+/4X/NmuHiwA+dQ+y4ejq974wUK67EHvgHvJz0PzgnfW7vX8v3JalOVg==",
+        "shasum": "4a5990177ee7f5a837dd12a19dddf8f8704ddf56",
+        "tarball": "https://registry.npmjs.org/101-text-base-adventure-game/-/101-text-base-adventure-game-2.1.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 37269,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIFXROE3siAEDt1eQQgNZ8DCx41GwgfWC+Mh8ouGgGC2MAiEAlMeMBXFJMGY3y9MC6jIDAvI2k8uAdk+qgMGhMPYISMg="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aimankhan",
+        "email": "aimhanif321@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aimankhan",
+            "email": "aimhanif321@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/101-text-base-adventure-game_2.1.2_1715021226413_0.5574603921468129"
+    },
+    "_hasShrinkwrap": false
+}
