@@ -1,0 +1,53 @@
+{
+    "name": "12simple-atm-machine",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "12simple-atm-machine": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.16"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "12simple-atm-machine@1.0.0",
+    "_nodeVersion": "20.11.0",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-sXQmDEte09jHPOB6vP7c6/LqYaCyo/dW0cRARDDh7ZJmQClGYdcxa5GaqvI+vYmHUZTLzyLl5th9Jv+O8yGqbQ==",
+        "shasum": "21fbcb1f0fd7d2858b933ada90f2203476d724a4",
+        "tarball": "https://registry.npmjs.org/12simple-atm-machine/-/12simple-atm-machine-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 16147,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDxC6fD7aJXRx8MZECqM1L8AZiAXegmsN4Rto4k67J9VgIgK4hu2ZVAcqOEOlxG8FaC3NFnyLdjGB6XizctQFsi6Sk="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kumarmathan11220",
+        "email": "mathankumar55530@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kumarmathan11220",
+            "email": "mathankumar55530@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/12simple-atm-machine_1.0.0_1711820985020_0.8910498882668427"
+    },
+    "_hasShrinkwrap": false
+}

@@ -1,0 +1,55 @@
+{
+    "name": "123md4-simple-calculator",
+    "version": "1.0.2",
+    "description": "A simple calculator with typescript. Node.js and inquirer",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "123md4-simple-calculator": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "zia ur rehman"
+    },
+    "license": "MIT",
+    "dependencies": {
+        "inquirer": "^9.2.17"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "123md4-simple-calculator@1.0.2",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-6tV50wRsPTyFf3/e1XkaquyQamlney4PyC846gI6JFr5156Lfic2RuSc5E+hhoQlKPvmHGqGyRxsw5JguGd9Dg==",
+        "shasum": "5805c3106f0a9b52952ac2c96d6060c0b259d056",
+        "tarball": "https://registry.npmjs.org/123md4-simple-calculator/-/123md4-simple-calculator-1.0.2.tgz",
+        "fileCount": 4,
+        "unpackedSize": 14753,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCe8d2qWQNeaXvwGsT92NiM/Xo0TWp1/8BGUJY1QjslfQIhAMLBVpcVWNjEJ70Vx2GXMrAtE0wnuGl8+XFD1nqmMqOb"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ziaalbalosh",
+        "email": "ziaalbaloshi17@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ziaalbalosh",
+            "email": "ziaalbaloshi17@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/123md4-simple-calculator_1.0.2_1713607488277_0.04388690886150881"
+    },
+    "_hasShrinkwrap": false
+}

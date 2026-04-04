@@ -1,0 +1,39 @@
+{
+    "name": "1289104698fu",
+    "version": "1.0.0",
+    "description": "",
+    "main": "a.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "_id": "1289104698fu@1.0.0",
+    "_npmVersion": "5.4.2",
+    "_nodeVersion": "8.7.0",
+    "_npmUser": {
+        "name": "fuwen1511b",
+        "email": "1289104698@qq.com"
+    },
+    "dist": {
+        "integrity": "sha512-OSADxUX36HznY3lgvfoQ7Mz2vJOgLQI3kmmToMrjN7+7UupD6E0IK5PIvYpVRpnDJxdfwCQTw2kPmMA4Bq6UHw==",
+        "shasum": "c85e1e1dbb8d3c50ded1a890455505e0c140a932",
+        "tarball": "https://registry.npmjs.org/1289104698fu/-/1289104698fu-1.0.0.tgz",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQDuiHQiXxiJEIAl4czAZZ2kX3fVZL1r+oFu88lWxWRSfQIgJibO00qcp4DlIyuwIuX5Ex/snC2aTM2/HVFmOs12dco="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "fuwen1511b",
+            "email": "1289104698@qq.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/1289104698fu-1.0.0.tgz_1509692748040_0.02331748022697866"
+    }
+}

@@ -1,0 +1,35 @@
+{
+    "name": "135f271d19b41a0eec5d553541d0dff5",
+    "version": "0.0.1",
+    "_id": "135f271d19b41a0eec5d553541d0dff5@0.0.1",
+    "scripts": {},
+    "_shasum": "53c744c72a7b1aa3dc157cb3e9f7fc745a180d58",
+    "_from": ".",
+    "_npmVersion": "3.3.12",
+    "_nodeVersion": "5.5.0",
+    "_npmUser": {
+        "name": "praser05",
+        "email": "praser05@gmail.com"
+    },
+    "dist": {
+        "shasum": "53c744c72a7b1aa3dc157cb3e9f7fc745a180d58",
+        "tarball": "https://registry.npmjs.org/135f271d19b41a0eec5d553541d0dff5/-/135f271d19b41a0eec5d553541d0dff5-0.0.1.tgz",
+        "integrity": "sha512-Jnf59g8RN14IDQF+gnNVdzA+pbhoiObbsJgYs1yta3Rbbel85I6MJMhMYK4ADzywkeGqNZ4Xp+iWSBgD1ldlXg==",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGBtNQhhZgB+9skP5s/f18rKTAnpE6wikBGkx8A6mv69AiB3SdrrCh5VLMsrOH5Fr04KWcWGttGvSPzQr423+fgjSw=="
+            }
+        ]
+    },
+    "maintainers": [
+        {
+            "name": "praser05",
+            "email": "praser05@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "packages-5-east.internal.npmjs.com",
+        "tmp": "tmp/135f271d19b41a0eec5d553541d0dff5-0.0.1.tgz_1456335626645_0.3435388735961169"
+    }
+}
