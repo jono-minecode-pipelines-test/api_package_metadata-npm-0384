@@ -1,0 +1,76 @@
+{
+    "name": "01basicreact",
+    "version": "0.1.9",
+    "private": false,
+    "bin": {
+        "01basicreact": "cli.js"
+    },
+    "dependencies": {
+        "@testing-library/jest-dom": "^5.17.0",
+        "@testing-library/react": "^13.4.0",
+        "@testing-library/user-event": "^13.5.0",
+        "react": "^18.2.0",
+        "react-dom": "^18.2.0",
+        "react-scripts": "5.0.1",
+        "serve": "^14.2.4",
+        "web-vitals": "^2.1.4"
+    },
+    "scripts": {
+        "start": "react-scripts start",
+        "build": "react-scripts build",
+        "test": "react-scripts test",
+        "eject": "react-scripts eject"
+    },
+    "eslintConfig": {
+        "extends": [
+            "react-app",
+            "react-app/jest"
+        ]
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    },
+    "gitHead": "8e7a63e4aac74fc1f39a68d4884bde7929e04301",
+    "description": "This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).",
+    "_id": "01basicreact@0.1.9",
+    "_nodeVersion": "18.13.0",
+    "_npmVersion": "8.19.3",
+    "dist": {
+        "integrity": "sha512-ARIkBc6NBRoMUATqoWLF1C2TdJv8BeA9pAdeY+1yLs/p6J56IpKcfaNMs49f/1HEi4s9dhcJO5hSixo5aZxHxw==",
+        "shasum": "cc8c9489fcf6cab85d4f2fc0f2fb83e6803b48fc",
+        "tarball": "https://registry.npmjs.org/01basicreact/-/01basicreact-0.1.9.tgz",
+        "fileCount": 11,
+        "unpackedSize": 26379,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIQCHYrO2krIPMKiCPmOhqlAeEtq79Iw4HGFplDquPI6jXQIgfOAbrh47YOokbmNLqj5Cb8cvNG3yiEnqjWihJ+hj6mQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kapilpagani",
+        "email": "kapil.pagani@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kapilpagani",
+            "email": "kapil.pagani@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/01basicreact_0.1.9_1741085302125_0.9254492444350746"
+    },
+    "_hasShrinkwrap": false
+}

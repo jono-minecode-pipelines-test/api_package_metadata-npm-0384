@@ -1,0 +1,47 @@
+{
+    "name": "01-custom",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "lodash": "^4.17.21"
+    },
+    "_id": "01-custom@1.0.0",
+    "_nodeVersion": "12.14.0",
+    "_npmVersion": "6.13.4",
+    "dist": {
+        "integrity": "sha512-ETw8JQ2o5n/lLl5ZoSCxuQxAvGCGM3x1ilIl56q4RCYBdCJFfSc5EXXJSY0kA2aWaE2YRcWm5wVJADjDR65dIA==",
+        "shasum": "e452b22df71daf70c58d557a2d898951acfe1fac",
+        "tarball": "https://registry.npmjs.org/01-custom/-/01-custom-1.0.0.tgz",
+        "fileCount": 2,
+        "unpackedSize": 378,
+        "npm-signature": "-----BEGIN PGP SIGNATURE-----\r\nVersion: OpenPGP.js v3.0.13\r\nComment: https://openpgpjs.org\r\n\r\nwsFcBAEBCAAQBQJgN2tfCRA9TVsSAnZWagAAf9wP+wX/AUGOfdxDWe3SQu1E\nD7u/HFN8D7kl9/c6mHY5ULKR1Ql8MZxugKzJdGP9RI7ZMHowgFvuaHWW5ARL\nL8yXaAjJkKzo4CEg64NtPlTdF60gjRgZdPxz1cW+YY99EyvOm1D5jA9ZH16g\n0SJqq8POe+sfe93iJ5Sa7E2vdlcCdleCi8UejY6J12XQD6ES3qiDAEHdd2sn\ntbbbES2xLJRgF4JK7SWaVgKWAX0swWbPZ0xvD8yrWiRGITHZzi97BExLqNKV\nDP1aPmuNim0kTeOj2tVrpIrSdBy4AQIPlLyKmS0Sdox7t+trGSIHk6XnSWid\nWm1HvEGq128wot+U6ccefD8zJEGl12QkF2S9Tqs531tf/cFxWaSgesVK2UZb\ntn4slQiXfuT9SbL448YnHIwPCD15bTyiykMecMnoQNfFCzE4Ky03/AONNt70\nPYXJD+z4B/nqqR+wlu3jcSvUuzbDQ/E5Ji3tSWUdf6TzOKJ3ScjL7oF2+klf\nu3kSM2wDEQCoQsFGWoI39HMlR2i8A4MOm6KAd2ME7D6iqqsLJyerH+lYRgpA\nmmUo6jUYhXJCqhxAqyJAqavziP6GkySp+0DL8a/2vzDJ5LGnDjzM/gehjZY0\nvfo7dj5g63LaecBCaCkoC7iT6Rr6gEgTFpCCCpTu80Rx/O7imGKH4Mf4P9mH\nKOAz\r\n=N4Am\r\n-----END PGP SIGNATURE-----\r\n",
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIQCLCckx1kjzDktOQMfxd3pIP7fpKKFf92uQrFpIFsJWrgIgOUNlt9VXZ4h0raWxffjPv1X+S5Kr/zXLDqZOe8ocsSk="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "duke-duchao",
+        "email": "2226814645du@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "duke-duchao",
+            "email": "2226814645du@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/01-custom_1.0.0_1614244702969_0.24617067843541007"
+    },
+    "_hasShrinkwrap": false
+}

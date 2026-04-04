@@ -1,0 +1,65 @@
+{
+    "name": "01-npm-testing-lib",
+    "version": "1.0.0",
+    "description": "it is only a testing npm lib to learn how to public packages",
+    "keywords": [],
+    "license": "MIT",
+    "author": {
+        "name": "Qugodev"
+    },
+    "main": "dist-node/index.js",
+    "types": "dist-node/index.d.ts",
+    "browser": "dist-browser/index.js",
+    "scripts": {
+        "build-browser": "tsc src/index.ts --outDir dist-browser --module ES6",
+        "build-node": "tsc src/index.ts --outDir dist-node",
+        "build": "npm run build-browser && npm run build-node"
+    },
+    "devDependencies": {
+        "typescript": "^5.8.3"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/Quinteroo/npm-test-package.git"
+    },
+    "homepage": "https://github.com/Quinteroo/npm-test-package#readme",
+    "engines": {
+        "node": ">=14.0.0"
+    },
+    "_id": "01-npm-testing-lib@1.0.0",
+    "gitHead": "dfafd216dd80cc663f2af7d72c623124d1635973",
+    "bugs": {
+        "url": "https://github.com/Quinteroo/npm-test-package/issues"
+    },
+    "_nodeVersion": "22.11.0",
+    "_npmVersion": "10.9.0",
+    "dist": {
+        "integrity": "sha512-GYNxpoiF3hiPpEW4v2jnsBFSUM+NZgPxsid/bUpG6Mpy4GUwUJ3rnYBg8gbpDT1DdG8ucpLRFsvPMw9LUeLPhQ==",
+        "shasum": "4c60d24cd21276572450bb2ae2a58cc6c43abdfe",
+        "tarball": "https://registry.npmjs.org/01-npm-testing-lib/-/01-npm-testing-lib-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 1564,
+        "signatures": [
+            {
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U",
+                "sig": "MEUCIQC2Kmr4FQg7QPTGbpTQUq+qNlMfwKPaxbFvdTa+rL9dlwIgV4Oq+n0iPX14pc+qQzO31SHldZgx1TePCRQfdnUGMRQ="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "qugodev",
+        "email": "hello.quinteroo@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "qugodev",
+            "email": "hello.quinteroo@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages-npm-production",
+        "tmp": "tmp/01-npm-testing-lib_1.0.0_1744051822810_0.6134292372047603"
+    },
+    "_hasShrinkwrap": false
+}

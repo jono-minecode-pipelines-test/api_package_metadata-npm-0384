@@ -1,0 +1,55 @@
+{
+    "name": "0038_student_management_system",
+    "version": "1.0.0",
+    "main": "main.js",
+    "type": "module",
+    "publishConfig": {
+        "access": "public"
+    },
+    "bin": {
+        "0038_student_management_system": "main.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.3.3"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "0038_student_management_system@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.2.4",
+    "dist": {
+        "integrity": "sha512-dLfB9nAo9k6NM7EoIg9Hel2W7eT7sTHsAgp4fDBtTR2fFNcfJt6oDLTyPNqBP00T/yGhCmYGhq1vee12eqof0A==",
+        "shasum": "4479591315d1fb117f4c874d96c247fe34988eb0",
+        "tarball": "https://registry.npmjs.org/0038_student_management_system/-/0038_student_management_system-1.0.0.tgz",
+        "fileCount": 4,
+        "unpackedSize": 25949,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEUCIAV+4GBG46FOP+smA9FhZJQA/V8xu1XkoN459fizqa8JAiEA6tKF0NHEtqvPlvXSsDFskCgAqcf89X9jrRaQnJ8f3Og="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "aitech03",
+        "email": "afnanzagq@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "aitech03",
+            "email": "afnanzagq@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0038_student_management_system_1.0.0_1720444475865_0.45461217940342036"
+    },
+    "_hasShrinkwrap": false
+}

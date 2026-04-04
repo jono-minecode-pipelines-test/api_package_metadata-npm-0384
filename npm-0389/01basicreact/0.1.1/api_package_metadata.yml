@@ -1,0 +1,76 @@
+{
+    "name": "01basicreact",
+    "version": "0.1.1",
+    "_id": "01basicreact@0.1.1",
+    "maintainers": [
+        {
+            "name": "kapilpagani",
+            "email": "kapil.pagani@gmail.com"
+        }
+    ],
+    "bin": {
+        "01basicreact": "cli.js"
+    },
+    "dist": {
+        "shasum": "6dd69c7ae98b0b2ed34bc6c4add05f0b2fb6cd49",
+        "tarball": "https://registry.npmjs.org/01basicreact/-/01basicreact-0.1.1.tgz",
+        "fileCount": 15,
+        "integrity": "sha512-E6Rk0huvr6cmGrjLLeyRbiOXHw8HBLcPBSU9xQOmdfdj6tMbbSsVqIRJ3SyFWhw+ZhH2uB5S4pcir0UzVHNeuw==",
+        "signatures": [
+            {
+                "sig": "MEUCIGYfFufHg02OXH7QU9szQEbkXEiDHiC9fa8Wv3j5YgNUAiEAgPcE+0pTX4Zbv/FAF8ZOxf4niiGmnu5uKO9frHKBdtQ=",
+                "keyid": "SHA256:DhQ8wR5APBvFHLF/+Tc+AYvPOdTpcIDqOhxsBHRwC7U"
+            }
+        ],
+        "unpackedSize": 523229
+    },
+    "gitHead": "8e7a63e4aac74fc1f39a68d4884bde7929e04301",
+    "private": false,
+    "scripts": {
+        "test": "react-scripts test",
+        "build": "react-scripts build",
+        "eject": "react-scripts eject",
+        "start": "react-scripts start"
+    },
+    "_npmUser": {
+        "name": "kapilpagani",
+        "email": "kapil.pagani@gmail.com"
+    },
+    "_npmVersion": "8.19.3",
+    "description": "This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).",
+    "directories": {},
+    "_nodeVersion": "18.13.0",
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    },
+    "dependencies": {
+        "react": "^18.2.0",
+        "serve": "^14.2.4",
+        "react-dom": "^18.2.0",
+        "web-vitals": "^2.1.4",
+        "react-scripts": "5.0.1",
+        "@testing-library/react": "^13.4.0",
+        "@testing-library/jest-dom": "^5.17.0",
+        "@testing-library/user-event": "^13.5.0"
+    },
+    "eslintConfig": {
+        "extends": [
+            "react-app",
+            "react-app/jest"
+        ]
+    },
+    "_hasShrinkwrap": false,
+    "_npmOperationalInternal": {
+        "tmp": "tmp/01basicreact_0.1.1_1741079979748_0.18903272198673338",
+        "host": "s3://npm-registry-packages-npm-production"
+    }
+}
