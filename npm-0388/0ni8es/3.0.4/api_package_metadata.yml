@@ -1,0 +1,45 @@
+{
+    "name": "0ni8es",
+    "version": "3.0.4",
+    "description": "0ni8es",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "kevincarter89xw"
+    },
+    "license": "ISC",
+    "_id": "0ni8es@3.0.4",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-NSRXpXwyl9u96QXDDoqlHlgFWsRsPoUREXRjdws7POzBqnYnD+L+kYh/qOQJjMWp4Zfnsf7l+NoAve6VsDEkYg==",
+        "shasum": "70902fa85a32c45ea9ffc0f051856f5665413b46",
+        "tarball": "https://registry.npmjs.org/0ni8es/-/0ni8es-3.0.4.tgz",
+        "fileCount": 2,
+        "unpackedSize": 776,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIHTxF3npRLM5L8mok6ifN1ip5IjjVwGdCUyt7SxqNSIUAiBlDxiLc6F/8O+IuFGgFLa00bE9OPXbrAld4WrQ5ZQ43Q=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "kevincarter89xw",
+        "email": "kevincarter89xw@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "kevincarter89xw",
+            "email": "kevincarter89xw@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0ni8es_3.0.4_1683297450384_0.7698514976355308"
+    },
+    "_hasShrinkwrap": false
+}

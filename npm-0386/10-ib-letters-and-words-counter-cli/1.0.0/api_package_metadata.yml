@@ -1,0 +1,54 @@
+{
+    "name": "10-ib-letters-and-words-counter-cli",
+    "version": "1.0.0",
+    "main": "index.js",
+    "type": "module",
+    "bin": {
+        "10-ib-letters-and-words-counter-cli": "index.js"
+    },
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "IB Coding School"
+    },
+    "license": "ISC",
+    "dependencies": {
+        "inquirer": "^9.2.22"
+    },
+    "devDependencies": {
+        "@types/inquirer": "^9.0.7"
+    },
+    "_id": "10-ib-letters-and-words-counter-cli@1.0.0",
+    "_nodeVersion": "20.11.1",
+    "_npmVersion": "10.8.0",
+    "dist": {
+        "integrity": "sha512-U8ykHQa8bWJp63kDr22qnelnxZbxs8QrV9m6i9q5QtgUg5gvVXEnK3rfONvNSg6ENJQ86u7fV5gjRqUrRS2m+g==",
+        "shasum": "580ac33895a4200a9f8b37995425eacbac88d63c",
+        "tarball": "https://registry.npmjs.org/10-ib-letters-and-words-counter-cli/-/10-ib-letters-and-words-counter-cli-1.0.0.tgz",
+        "fileCount": 5,
+        "unpackedSize": 17838,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEQCIGXSsnMaLGzVvWPQi4NQbPgB1uj1f+nwTh6Xm/LOA+dGAiAR0+WBD9vYRC3mQqZ42EbHeogUoZwOui1la+8Nmxi7Fw=="
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "ib_coding786",
+        "email": "illahibuxjagirani@gmail.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "ib_coding786",
+            "email": "illahibuxjagirani@gmail.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/10-ib-letters-and-words-counter-cli_1.0.0_1717751673624_0.5501821417992994"
+    },
+    "_hasShrinkwrap": false
+}

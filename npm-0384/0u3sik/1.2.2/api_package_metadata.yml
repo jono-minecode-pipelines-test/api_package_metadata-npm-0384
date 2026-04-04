@@ -1,0 +1,45 @@
+{
+    "name": "0u3sik",
+    "version": "1.2.2",
+    "description": "0u3sik",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "author": {
+        "name": "robertgreen55ff"
+    },
+    "license": "ISC",
+    "_id": "0u3sik@1.2.2",
+    "_nodeVersion": "16.14.0",
+    "_npmVersion": "8.5.2",
+    "dist": {
+        "integrity": "sha512-KmbaoN9IgZ2Yk1U3y3yziSvzOt2kgS7uPj3aI6REmaBDJIPzAsLaLPWHeS+FRMnGM0QcC3vtEeDaXmglyTXluw==",
+        "shasum": "52304690125bc4e09d51525ef451899da2ee943a",
+        "tarball": "https://registry.npmjs.org/0u3sik/-/0u3sik-1.2.2.tgz",
+        "fileCount": 2,
+        "unpackedSize": 809,
+        "signatures": [
+            {
+                "keyid": "SHA256:jl3bwswu80PjjokCgh0o2w5c2U4LhQAE57gj9cz1kzA",
+                "sig": "MEYCIQCKGPXOTy1DYnVGZYNEgV0/yDuniWJXshjYapDNYcix4wIhANnbE9VA60O6yNGIq1cXowCv7ynaOXwf3JQKiogCZg5h"
+            }
+        ]
+    },
+    "_npmUser": {
+        "name": "robertgreen55ff",
+        "email": "robertgreen55ff@cultureleb.com"
+    },
+    "directories": {},
+    "maintainers": [
+        {
+            "name": "robertgreen55ff",
+            "email": "robertgreen55ff@cultureleb.com"
+        }
+    ],
+    "_npmOperationalInternal": {
+        "host": "s3://npm-registry-packages",
+        "tmp": "tmp/0u3sik_1.2.2_1683444686308_0.24128914264162193"
+    },
+    "_hasShrinkwrap": false
+}
